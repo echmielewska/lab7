@@ -1,0 +1,15 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="lab7.MainWindow"
+        Title="DNA 4-mer Counter">
+  <StackPanel Margin="10" Spacing="8">
+    <TextBlock Text="Wprowadź sekwencję DNA (ACGT):"/>
+    <TextBox x:Name="InputTextBox" AcceptsReturn="True" Height="80" TextWrapping="Wrap"/>
+    <Button x:Name="CountButton" Content="Policz 4-mer" HorizontalAlignment="Left" Click="CountButton_Click"/>
+    <TextBlock Text="Wyniki (sekcja : liczba)" Margin="0,8,0,0"/>
+    <ListBox x:Name="ResultsListBox" Height="160"/>
+  </StackPanel>
+</Window>
